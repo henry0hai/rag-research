@@ -1,5 +1,5 @@
 from langchain_core.tools import tool
-from duckduckgo_search import DDGS
+from ddgs import DDGS
 from langgraph.prebuilt import create_react_agent
 import numexpr
 
